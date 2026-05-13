@@ -1,18 +1,19 @@
 # 242. Valid Anagram
 
-**Link:** https://neetcode.io/problems/is-anagram/question
-**Difficulty:** Easy
-**Topic:** Arrays & Hashing
+**Link:** https://neetcode.io/problems/is-anagram/question\
+**Difficulty:** Easy\
+**Topic:** Arrays & Hashing\
 **Status:** ✅ Solved
 
 ---
 
 ## Solution 1 (Intuition)
 
-**Approach:** Convert str to list. Compare each char by removing found char.
+**Approach:** Convert str to list. Compare each char by removing found char.\
 **Time:** O(n²) | **Space:** O(n)
 
-​```python
+
+```python
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
@@ -30,10 +31,11 @@ class Solution:
 
 ## Solution 2 ✅
 
-**Approach:** Use a hashmap (dict) to track char count.
+**Approach:** Use a hashmap (dict) to track char count.\
 **Time:** O(n) | **Space:** O(1) since fixed set of 26 chars
 
-​```python
+
+```python
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
@@ -50,10 +52,11 @@ class Solution:
 
 ## Solution 3
 
-**Approach:** Compare two sorted str.
+**Approach:** Compare two sorted str.\
 **Time:** O(nlogn) | **Space:** O(n)
 
-​```python
+
+```python
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):

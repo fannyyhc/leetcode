@@ -40,37 +40,37 @@ Personal repository of LeetCode solutions written in Python, organized by topic.
 
 Each problem is stored as a .md file named {problem_number}_{snake_case_title}.md.
 
-# 1. Two Sum
+## 1. Two Sum
 
-**Link:** https://leetcode.com/problems/two-sum/
-**Difficulty:** Easy
-**Topic:** Arrays & Hashing
+**Link:** https://leetcode.com/problems/two-sum/\
+**Difficulty:** Easy\
+**Topic:** Arrays & Hashing\
 **Status:** ✅ Solved  |  ⚠️ Revisit
 
 ---
 
 ## Solution 1 — Brute Force
 
-**Approach:** Check every pair of numbers until the target sum is found.
+**Approach:** Check every pair of numbers until the target sum is found.\
 **Time:** O(n²) | **Space:** O(1)
 
-​```python
+```python
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         for i in range(len(nums)):
             for j in range(i + 1, len(nums)):
                 if nums[i] + nums[j] == target:
                     return [i, j]
-​```
+```
 
 ---
 
 ## Solution 2 — Hash Map
 
-**Approach:** Store each number's index as we iterate. For each element, check if its complement already exists in the map.
+**Approach:** Store each number's index as we iterate. For each element, check if its complement already exists in the map.\
 **Time:** O(n) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         seen = {}
@@ -79,7 +79,7 @@ class Solution:
             if complement in seen:
                 return [seen[complement], i]
             seen[num] = i
-​```
+```
 
 ---
 

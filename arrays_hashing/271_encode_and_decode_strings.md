@@ -1,18 +1,18 @@
 # 271. Encode and Decode Strings
 
-**Link:** https://neetcode.io/problems/string-encode-and-decode/question
-**Difficulty:** Medium
-**Topic:** Arrays & Hashing
+**Link:** https://neetcode.io/problems/string-encode-and-decode/question\
+**Difficulty:** Medium\
+**Topic:** Arrays & Hashing\
 **Status:** ⚠️ Revisit
 
 ---
 
 ## Solution 1
 
-**Approach:** Use ":;" as delimiter.
+**Approach:** Use ":;" as delimiter.\
 **Time:** O(m) | **Space:** O(m+n)
 
-​```python
+```python
 class Solution:
 
     def encode(self, strs: List[str]) -> str:
@@ -32,10 +32,10 @@ class Solution:
 
 ## Solution 2 ✅
 
-**Approach:** Use the length of string and a `#` as delimeter.
+**Approach:** Use the length of string and a `#` as delimeter.\
 **Time:** O(m) | **Space:** O(m+n)
 
-​```python
+```python
 class Solution:
     def encode(self, strs: List[str]) -> str:
         res = ""

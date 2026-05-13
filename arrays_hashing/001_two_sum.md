@@ -1,18 +1,18 @@
 # 1. Two Sum
 
-**Link:** https://leetcode.com/problems/two-sum/
-**Difficulty:** Easy
-**Topic:** Arrays & Hashing
+**Link:** https://leetcode.com/problems/two-sum/\
+**Difficulty:** Easy\
+**Topic:** Arrays & Hashing\
 **Status:** ✅ Solved
 
 ---
 
 ## Solution 1 (Intuition)
 
-**Approach:** Check every pair of numbers until the target sum is found.
+**Approach:** Check every pair of numbers until the target sum is found.\
 **Time:** O(n²) | **Space:** O(1)
 
-​```python
+```python
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         for i in range(len(nums)):
@@ -24,10 +24,10 @@ class Solution:
 
 ## Solution 2 ✅
 
-**Approach:** Store each number's index as we iterate. For each element, check if its difference already exists in the map.
+**Approach:** Store each number's index as we iterate. For each element, check if its difference already exists in the map.\
 **Time:** O(n) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         numMap = {}

@@ -1,18 +1,18 @@
 # 217. Contains Duplicate
 
-**Link:** https://neetcode.io/problems/duplicate-integer/question
-**Difficulty:** Easy
-**Topic:** Arrays & Hashing
+**Link:** https://neetcode.io/problems/duplicate-integer/question\
+**Difficulty:** Easy\
+**Topic:** Arrays & Hashing\
 **Status:** ✅ Solved
 
 ---
 
 ## Solution 1 (Intuition)
 
-**Approach:** Use a list to track visited items.
+**Approach:** Use a list to track visited items.\
 **Time:** O(n²) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def hasDuplicate(self, nums: List[int]) -> bool:
         visit = []
@@ -26,10 +26,10 @@ class Solution:
 
 ## Solution 2 ✅
 
-**Approach:** Use a set to track visited items.
+**Approach:** Use a set to track visited items.\
 **Time:** O(n) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def hasDuplicate(self, nums: List[int]) -> bool:
         visit = set()
@@ -42,10 +42,10 @@ class Solution:
 
 ## Solution 3
 
-**Approach:** Sort nums to check if equals to [i+1]
+**Approach:** Sort nums to check if equals to [i+1]\
 **Time:** O(nlogn) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def hasDuplicate(self, nums: List[int]) -> bool:
         nums.sort()

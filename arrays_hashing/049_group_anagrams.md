@@ -1,18 +1,18 @@
 # 049. Group Anagrams
 
-**Link:** https://neetcode.io/problems/anagram-groups/question
-**Difficulty:** Medium
-**Topic:** Arrays & Hashing
+**Link:** https://neetcode.io/problems/anagram-groups/question\
+**Difficulty:** Medium\
+**Topic:** Arrays & Hashing\
 **Status:** ⚠️ Revisit
 
 ---
 
 ## Solution 1 ✅
 
-**Approach:** Count each char of a word and convert to a tuple to store as key in dict. Group anagrams as value.
+**Approach:** Count each char of a word and convert to a tuple to store as key in dict. Group anagrams as value.\
 **Time:** O(nm) | **Space:** O(nm)
 
-​```python
+```python
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
         strsMap = {}

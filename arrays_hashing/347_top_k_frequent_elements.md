@@ -1,18 +1,18 @@
 # 347. Top K Frequent Elements
 
-**Link:** https://neetcode.io/problems/top-k-elements-in-list/question
-**Difficulty:** Medium
-**Topic:** Arrays & Hashing
+**Link:** https://neetcode.io/problems/top-k-elements-in-list/question\
+**Difficulty:** Medium\
+**Topic:** Arrays & Hashing\
 **Status:** ⚠️ Revisit
 
 ---
 
 ## Solution 1
 
-**Approach:** Use a dict to store num and its frequency. Sort the dict by value in descending order to get k elements.
+**Approach:** Use a dict to store num and its frequency. Sort the dict by value in descending order to get k elements.\
 **Time:** O(nlogn) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
         count = {}
@@ -30,10 +30,10 @@ class Solution:
 
 ## Solution 2 (bucket sort) ✅
 
-**Approach:** Use a dict to store count then save the num to a list based on their frequencies (as index).
+**Approach:** Use a dict to store count then save the num to a list based on their frequencies (as index).\
 **Time:** O(n) | **Space:** O(n)
 
-​```python
+```python
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
         count = {}
