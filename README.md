@@ -1,0 +1,111 @@
+# 🧩 LeetCode Solutions
+
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-0-orange?style=flat)
+![Goal](https://img.shields.io/badge/Goal-Interview%20Prep-blueviolet?style=flat)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-May%202026-lightgrey?style=flat)
+
+Personal repository of LeetCode solutions written in Python, organized by topic. Built as an ongoing resource for software engineering interview preparation — covering problems across multiple curated lists and problem sets.
+
+---
+
+
+## 📊 Progress Tracker
+
+| Topic | Solved |
+|-------|--------|
+| Arrays & Hashing | 0 |
+| Two Pointers | 0 |
+| Sliding Window | 0 |
+| Stack | 0 |
+| Binary Search | 0 |
+| Linked List | 0 |
+| Trees | 0 |
+| Tries | 0 |
+| Heap / Priority Queue | 0 |
+| Backtracking | 0 |
+| Graphs | 0 |
+| Advanced Graphs | 0 |
+| 1D Dynamic Programming | 0 |
+| 2D Dynamic Programming | 0 |
+| Greedy | 0 |
+| Intervals | 0 |
+| Math & Geometry | 0 |
+| Bit Manipulation | 0 |
+| **Total** | **0** |
+
+---
+
+## 🗂️ Solution Format
+
+Each solution file follows this template:
+
+```python
+"""
+Problem: Two Sum (LC #1)
+Link:    https://leetcode.com/problems/two-sum/
+Difficulty: Easy
+Topic:   Arrays & Hashing
+Status:  ✅ Solved  |  ⚠️ Revisit
+
+Approach:
+    Use a hash map to store each number's index as we iterate.
+    For each element, check if its complement already exists in the map.
+
+Time Complexity:  O(n)
+Space Complexity: O(n)
+"""
+
+from typing import List
+
+
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+        seen = {}
+        for i, num in enumerate(nums):
+            complement = target - num
+            if complement in seen:
+                return [seen[complement], i]
+            seen[num] = i
+        return []
+```
+
+---
+
+## 🚀 Running Solutions Locally
+
+**Requirements:** Python 3.10+
+
+```bash
+# Clone the repo
+git clone https://github.com/<your-username>/leetcode.git
+cd leetcode
+
+# Run a specific solution
+python arrays_hashing/0001_two_sum.py
+```
+
+No external libraries are required — solutions use only the Python standard library.
+
+---
+
+## 🧠 Approach & Resources
+
+Problems are organized by topic and pattern rather than by problem set, so solutions from NeetCode 150, Blind 75, LeetCode 75, or any other list all live in the same structure.
+
+**Key Resources:**
+- [NeetCode.io](https://neetcode.io/practice) — roadmap, video walkthroughs
+- [LeetCode](https://leetcode.com) — problem set
+- [Python Docs](https://docs.python.org/3/) — standard library reference
+
+---
+
+## 📌 Goals
+
+- [ ] Build a strong foundation across all core topics
+- [ ] Write clear time/space complexity notes for every solution
+- [ ] Continuously revisit and improve past solutions
+
+---
+
+*Updated regularly as problems are completed.*
