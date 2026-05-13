@@ -1,7 +1,7 @@
 # 🧩 LeetCode Solutions
 
 ![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-0-orange?style=flat)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-6-orange?style=flat)
 ![Goal](https://img.shields.io/badge/Goal-Interview%20Prep-blueviolet?style=flat)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-May%202026-lightgrey?style=flat)
 
@@ -14,7 +14,7 @@ Personal repository of LeetCode solutions written in Python, organized by topic.
 
 | Topic | Solved |
 |-------|--------|
-| Arrays & Hashing | 0 |
+| Arrays & Hashing | 6 |
 | Two Pointers | 0 |
 | Sliding Window | 0 |
 | Stack | 0 |
@@ -32,33 +32,45 @@ Personal repository of LeetCode solutions written in Python, organized by topic.
 | Intervals | 0 |
 | Math & Geometry | 0 |
 | Bit Manipulation | 0 |
-| **Total** | **0** |
+| **Total** | **6** |
 
 ---
 
 ## 🗂️ Solution Format
 
-Each solution file follows this template:
+Each problem is stored as a .md file named {problem_number}_{snake_case_title}.md.
 
-```python
-"""
-Problem: Two Sum (LC #1)
-Link:    https://leetcode.com/problems/two-sum/
-Difficulty: Easy
-Topic:   Arrays & Hashing
-Status:  ✅ Solved  |  ⚠️ Revisit
+# 1. Two Sum
 
-Approach:
-    Use a hash map to store each number's index as we iterate.
-    For each element, check if its complement already exists in the map.
+**Link:** https://leetcode.com/problems/two-sum/
+**Difficulty:** Easy
+**Topic:** Arrays & Hashing
+**Status:** ✅ Solved  |  ⚠️ Revisit
 
-Time Complexity:  O(n)
-Space Complexity: O(n)
-"""
+---
 
-from typing import List
+## Solution 1 — Brute Force
 
+**Approach:** Check every pair of numbers until the target sum is found.
+**Time:** O(n²) | **Space:** O(1)
 
+​```python
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+        for i in range(len(nums)):
+            for j in range(i + 1, len(nums)):
+                if nums[i] + nums[j] == target:
+                    return [i, j]
+​```
+
+---
+
+## Solution 2 — Hash Map
+
+**Approach:** Store each number's index as we iterate. For each element, check if its complement already exists in the map.
+**Time:** O(n) | **Space:** O(n)
+
+​```python
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         seen = {}
@@ -67,8 +79,13 @@ class Solution:
             if complement in seen:
                 return [seen[complement], i]
             seen[num] = i
-        return []
-```
+​```
+
+---
+
+## Notes
+
+- The hash map approach trades space for time — worth knowing both for interviews
 
 ---
 
@@ -80,10 +97,9 @@ class Solution:
 # Clone the repo
 git clone https://github.com/<your-username>/leetcode.git
 cd leetcode
-
-# Run a specific solution
-python arrays_hashing/0001_two_sum.py
 ```
+
+Solutions are written in Python inside `.md` files. To run a solution, copy the code block into a `.py` file or paste it directly into your editor / LeetCode.
 
 No external libraries are required — solutions use only the Python standard library.
 
