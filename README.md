@@ -1,7 +1,7 @@
 # 🧩 LeetCode Solutions
 
 ![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-6-orange?style=flat)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-12-orange?style=flat)
 ![Goal](https://img.shields.io/badge/Goal-Interview%20Prep-blueviolet?style=flat)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-May%202026-lightgrey?style=flat)
 
@@ -14,7 +14,7 @@ Personal repository of LeetCode solutions written in Python, organized by topic.
 
 | Topic | Solved |
 |-------|--------|
-| Arrays & Hashing | 6 |
+| Arrays & Hashing | 12 |
 | Two Pointers | 0 |
 | Sliding Window | 0 |
 | Stack | 0 |
@@ -32,7 +32,7 @@ Personal repository of LeetCode solutions written in Python, organized by topic.
 | Intervals | 0 |
 | Math & Geometry | 0 |
 | Bit Manipulation | 0 |
-| **Total** | **6** |
+| **Total** | **12** |
 
 ---
 
